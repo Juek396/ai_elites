@@ -1,0 +1,12 @@
+fastapi==0.110.0
+uvicorn==0.27.1
+
+torch>=2.0.0
+transformers>=4.38.0
+huggingface-hub>=0.20.0
+
+librosa>=0.10.1
+soundfile>=0.12.1
+numpy>=1.23.0
+
+pydantic>=2.5.0
